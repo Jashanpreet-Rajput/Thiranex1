@@ -1,0 +1,119 @@
+/* Base Reset & Typography */
+:root {
+    --text-color: #1a1a1a;
+    --bg-color: #fcfcfc;
+    --link-color: #0056b3;
+    --link-focus-bg: #e6f2ff;
+    --border-color: #cccccc;
+}
+
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Accessibility: The Skip Link */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: #000;
+    color: white;
+    padding: 8px;
+    z-index: 100;
+    transition: top 0.2s;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+/* Navigation */
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--link-color);
+    font-weight: bold;
+    padding: 5px;
+    border-radius: 4px;
+}
+
+/* Accessibility: Clear focus states for keyboard navigation */
+a:focus, button:focus, input:focus, textarea:focus {
+    outline: 3px solid var(--link-color);
+    outline-offset: 2px;
+    background-color: var(--link-focus-bg);
+}
+
+nav a[aria-current="page"] {
+    text-decoration: underline;
+    color: #000;
+}
+
+/* Forms */
+.contact-form {
+    max-width: 500px;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+button {
+    background-color: var(--link-color);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #004494;
+}
+
+/* Articles and Sections */
+section {
+    margin-bottom: 3rem;
+}
+
+article {
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    border-left: 4px solid var(--link-color);
+    background: #f4f4f4;
+}
+
+footer {
+    margin-top: 4rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-color);
+    text-align: center;
+    font-size: 0.9rem;
+}
